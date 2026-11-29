@@ -85,6 +85,7 @@
 | `src/aegis/research/holdout.py` | IMPLEMENTED |
 | `src/aegis/research/ic_analysis.py` | IMPLEMENTED |
 | `src/aegis/research/leverage.py` | IMPLEMENTED |
+| `src/aegis/research/ml_ranker.py` | IMPLEMENTED |
 | `src/aegis/research/rank_model.py` | IMPLEMENTED |
 | `src/aegis/research/signal_library.py` | IMPLEMENTED |
 | `src/aegis/research/strategy_v2.py` | IMPLEMENTED |

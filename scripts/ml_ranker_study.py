@@ -111,7 +111,7 @@ def main(argv=None) -> int:
     }
     returns = {}
     for name, frame in scores.items():
-        frame = frame.where(frame.index >= first)
+        frame = frame.where(pd.Series(frame.index >= first, index=frame.index), axis=0)
         report["rank_ic"][name] = ml.rank_ic(frame, forward)
         for label, change in PORTFOLIOS.items():
             result = study.simulate_scores(
